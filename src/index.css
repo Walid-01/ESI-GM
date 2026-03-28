@@ -5,7 +5,7 @@
   --linear-degrade: #F8FAFC;
   --color: #64748B;
   --demo-color: #2B4C9F;
-  --box-color: #FFFFFF;
+  --box-color: #F8FAFC;
   --title-color: #0F172A;
   --container-color: #FFF;
   --border-color: #E2E8F0;
@@ -212,6 +212,7 @@ h1, h3 {
   display: flex;
   align-items: center;
   margin-top: 12px;
+  
 }
 
 #container .input-box img {
@@ -224,6 +225,7 @@ h1, h3 {
 
 #container .input-box input {
   padding-left: 35px;
+  color: var(--color);
 }
 
 #container .explain{
